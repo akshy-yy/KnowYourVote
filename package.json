@@ -1,0 +1,11 @@
+{
+  "name": "knowyourvote",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "powershell -Command \"Start-Process npm -ArgumentList 'run','dev:server' -NoNewWindow; npm run dev:client\"",
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "install:all": "cd client && npm install && cd ../server && npm install"
+  }
+}
